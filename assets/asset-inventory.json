@@ -1,0 +1,802 @@
+[
+  {
+    "index": 0,
+    "id": "83:530",
+    "name": "03_Lazzaro-Product_Listing",
+    "format": "PNG",
+    "width": 2880,
+    "height": 5950,
+    "aspectRatio": "0.484",
+    "size": 10713424
+  },
+  {
+    "index": 1,
+    "id": "83:531",
+    "name": "ABOUT OUR PRODUCT",
+    "format": "PNG",
+    "width": 2880,
+    "height": 716,
+    "aspectRatio": "4.022",
+    "size": 2371805
+  },
+  {
+    "index": 2,
+    "id": "83:1001",
+    "name": "handsome-young-man-using-perfume-bearded-man-spraying-luxury-perfume 1",
+    "format": "PNG",
+    "width": 2880,
+    "height": 716,
+    "aspectRatio": "4.022",
+    "size": 3284491
+  },
+  {
+    "index": 3,
+    "id": "83:533",
+    "name": "Ellipse 4147",
+    "format": "PNG",
+    "width": 1141,
+    "height": 709,
+    "aspectRatio": "1.609",
+    "size": 666658
+  },
+  {
+    "index": 4,
+    "id": "83:534",
+    "name": "image 588256833",
+    "format": "PNG",
+    "width": 2880,
+    "height": 716,
+    "aspectRatio": "4.022",
+    "size": 9840
+  },
+  {
+    "index": 5,
+    "id": "83:535",
+    "name": "Rectangle 161125458",
+    "format": "PNG",
+    "width": 2880,
+    "height": 672,
+    "aspectRatio": "4.286",
+    "size": 109255
+  },
+  {
+    "index": 6,
+    "id": "83:536",
+    "name": "CTA",
+    "format": "PNG",
+    "width": 2880,
+    "height": 441,
+    "aspectRatio": "6.531",
+    "size": 319739
+  },
+  {
+    "index": 7,
+    "id": "83:540",
+    "name": "Navbar Container",
+    "format": "PNG",
+    "width": 2880,
+    "height": 192,
+    "aspectRatio": "15.000",
+    "size": 73394
+  },
+  {
+    "index": 8,
+    "id": "83:541",
+    "name": "Frame 2147241057",
+    "format": "PNG",
+    "width": 322,
+    "height": 82,
+    "aspectRatio": "3.927",
+    "size": 4378
+  },
+  {
+    "index": 9,
+    "id": "83:544",
+    "name": "Navbar Website",
+    "format": "PNG",
+    "width": 672,
+    "height": 112,
+    "aspectRatio": "6.000",
+    "size": 53586
+  },
+  {
+    "index": 10,
+    "id": "83:547",
+    "name": "Frame 2147226222",
+    "format": "PNG",
+    "width": 154,
+    "height": 80,
+    "aspectRatio": "1.925",
+    "size": 1732
+  },
+  {
+    "index": 11,
+    "id": "83:548",
+    "name": "Button",
+    "format": "PNG",
+    "width": 154,
+    "height": 70,
+    "aspectRatio": "2.200",
+    "size": 1717
+  },
+  {
+    "index": 12,
+    "id": "83:551",
+    "name": "Frame 2147226221",
+    "format": "PNG",
+    "width": 470,
+    "height": 80,
+    "aspectRatio": "5.875",
+    "size": 12998
+  },
+  {
+    "index": 13,
+    "id": "83:552",
+    "name": "Button",
+    "format": "PNG",
+    "width": 220,
+    "height": 80,
+    "aspectRatio": "2.750",
+    "size": 2387
+  },
+  {
+    "index": 14,
+    "id": "83:556",
+    "name": "Button",
+    "format": "PNG",
+    "width": 234,
+    "height": 80,
+    "aspectRatio": "2.925",
+    "size": 10366
+  },
+  {
+    "index": 15,
+    "id": "83:563",
+    "name": "Frame 1321314930",
+    "format": "PNG",
+    "width": 212,
+    "height": 107,
+    "aspectRatio": "1.981",
+    "size": 4759
+  },
+  {
+    "index": 16,
+    "id": "83:564",
+    "name": "Cart",
+    "format": "PNG",
+    "width": 88,
+    "height": 107,
+    "aspectRatio": "0.822",
+    "size": 2965
+  },
+  {
+    "index": 17,
+    "id": "83:565",
+    "name": "Bag",
+    "format": "PNG",
+    "width": 88,
+    "height": 94,
+    "aspectRatio": "0.936",
+    "size": 2251
+  },
+  {
+    "index": 18,
+    "id": "83:566",
+    "name": "Icon",
+    "format": "PNG",
+    "width": 48,
+    "height": 48,
+    "aspectRatio": "1.000",
+    "size": 628
+  },
+  {
+    "index": 19,
+    "id": "83:570",
+    "name": "Cart",
+    "format": "PNG",
+    "width": 88,
+    "height": 96,
+    "aspectRatio": "0.917",
+    "size": 2548
+  },
+  {
+    "index": 20,
+    "id": "83:571",
+    "name": "Bag",
+    "format": "PNG",
+    "width": 88,
+    "height": 94,
+    "aspectRatio": "0.936",
+    "size": 2543
+  },
+  {
+    "index": 21,
+    "id": "83:572",
+    "name": "user 1",
+    "format": "PNG",
+    "width": 48,
+    "height": 48,
+    "aspectRatio": "1.000",
+    "size": 907
+  },
+  {
+    "index": 22,
+    "id": "83:598",
+    "name": "Texture",
+    "format": "PNG",
+    "width": 2880,
+    "height": 716,
+    "aspectRatio": "4.022",
+    "size": 9840
+  },
+  {
+    "index": 23,
+    "id": "83:684",
+    "name": "Frame 2147241060",
+    "format": "PNG",
+    "width": 2880,
+    "height": 4204,
+    "aspectRatio": "0.685",
+    "size": 8254137
+  },
+  {
+    "index": 24,
+    "id": "83:687",
+    "name": "Frame 2147241062",
+    "format": "PNG",
+    "width": 2562,
+    "height": 3636,
+    "aspectRatio": "0.705",
+    "size": 8170400
+  },
+  {
+    "index": 25,
+    "id": "83:688",
+    "name": "Frame 48096222",
+    "format": "PNG",
+    "width": 822,
+    "height": 1180,
+    "aspectRatio": "0.697",
+    "size": 892681
+  },
+  {
+    "index": 26,
+    "id": "83:689",
+    "name": "Frame 48096681",
+    "format": "PNG",
+    "width": 374,
+    "height": 76,
+    "aspectRatio": "4.921",
+    "size": 4569
+  },
+  {
+    "index": 27,
+    "id": "83:692",
+    "name": "Frame 48096224",
+    "format": "PNG",
+    "width": 758,
+    "height": 618,
+    "aspectRatio": "1.227",
+    "size": 857100
+  },
+  {
+    "index": 28,
+    "id": "83:693",
+    "name": "Gemini_Generated_Image_hg7q8ghg7q8ghg7q 2",
+    "format": "PNG",
+    "width": 758,
+    "height": 618,
+    "aspectRatio": "1.227",
+    "size": 857100
+  },
+  {
+    "index": 29,
+    "id": "83:694",
+    "name": "Frame 48096223",
+    "format": "PNG",
+    "width": 758,
+    "height": 96,
+    "aspectRatio": "7.896",
+    "size": 7785
+  },
+  {
+    "index": 30,
+    "id": "83:697",
+    "name": "Frame 2147241061",
+    "format": "PNG",
+    "width": 758,
+    "height": 102,
+    "aspectRatio": "7.431",
+    "size": 9415
+  },
+  {
+    "index": 31,
+    "id": "83:698",
+    "name": "Button.base",
+    "format": "PNG",
+    "width": 382,
+    "height": 102,
+    "aspectRatio": "3.745",
+    "size": 5177
+  },
+  {
+    "index": 32,
+    "id": "83:703",
+    "name": "Button.base",
+    "format": "PNG",
+    "width": 334,
+    "height": 102,
+    "aspectRatio": "3.275",
+    "size": 4176
+  },
+  {
+    "index": 33,
+    "id": "83:707",
+    "name": "Frame 48096685",
+    "format": "PNG",
+    "width": 822,
+    "height": 1180,
+    "aspectRatio": "0.697",
+    "size": 789105
+  },
+  {
+    "index": 34,
+    "id": "83:708",
+    "name": "Frame 48096681",
+    "format": "PNG",
+    "width": 374,
+    "height": 76,
+    "aspectRatio": "4.921",
+    "size": 4569
+  },
+  {
+    "index": 35,
+    "id": "83:711",
+    "name": "Frame 48096224",
+    "format": "PNG",
+    "width": 758,
+    "height": 618,
+    "aspectRatio": "1.227",
+    "size": 754519
+  },
+  {
+    "index": 36,
+    "id": "83:712",
+    "name": "perfume-ad-rock-with-smoke-effect-generative-ai 2",
+    "format": "PNG",
+    "width": 758,
+    "height": 618,
+    "aspectRatio": "1.227",
+    "size": 754519
+  },
+  {
+    "index": 37,
+    "id": "83:713",
+    "name": "Frame 48096223",
+    "format": "PNG",
+    "width": 758,
+    "height": 96,
+    "aspectRatio": "7.896",
+    "size": 7526
+  },
+  {
+    "index": 38,
+    "id": "83:716",
+    "name": "Frame 2147241061",
+    "format": "PNG",
+    "width": 758,
+    "height": 102,
+    "aspectRatio": "7.431",
+    "size": 9415
+  },
+  {
+    "index": 39,
+    "id": "83:717",
+    "name": "Button.base",
+    "format": "PNG",
+    "width": 382,
+    "height": 102,
+    "aspectRatio": "3.745",
+    "size": 5177
+  },
+  {
+    "index": 40,
+    "id": "83:722",
+    "name": "Button.base",
+    "format": "PNG",
+    "width": 334,
+    "height": 102,
+    "aspectRatio": "3.275",
+    "size": 4176
+  },
+  {
+    "index": 41,
+    "id": "83:726",
+    "name": "Frame 48096686",
+    "format": "PNG",
+    "width": 822,
+    "height": 1180,
+    "aspectRatio": "0.697",
+    "size": 984002
+  },
+  {
+    "index": 42,
+    "id": "83:727",
+    "name": "Frame 48096681",
+    "format": "PNG",
+    "width": 374,
+    "height": 76,
+    "aspectRatio": "4.921",
+    "size": 4569
+  },
+  {
+    "index": 43,
+    "id": "83:730",
+    "name": "Frame 48096224",
+    "format": "PNG",
+    "width": 758,
+    "height": 618,
+    "aspectRatio": "1.227",
+    "size": 938861
+  },
+  {
+    "index": 44,
+    "id": "83:731",
+    "name": "perfume-bottle-nature 2",
+    "format": "PNG",
+    "width": 758,
+    "height": 618,
+    "aspectRatio": "1.227",
+    "size": 938861
+  },
+  {
+    "index": 45,
+    "id": "83:732",
+    "name": "Frame 48096223",
+    "format": "PNG",
+    "width": 758,
+    "height": 96,
+    "aspectRatio": "7.896",
+    "size": 7952
+  },
+  {
+    "index": 46,
+    "id": "83:735",
+    "name": "Frame 2147241061",
+    "format": "PNG",
+    "width": 758,
+    "height": 102,
+    "aspectRatio": "7.431",
+    "size": 9415
+  },
+  {
+    "index": 47,
+    "id": "83:736",
+    "name": "Button.base",
+    "format": "PNG",
+    "width": 382,
+    "height": 102,
+    "aspectRatio": "3.745",
+    "size": 5177
+  },
+  {
+    "index": 48,
+    "id": "83:741",
+    "name": "Button.base",
+    "format": "PNG",
+    "width": 334,
+    "height": 102,
+    "aspectRatio": "3.275",
+    "size": 4176
+  },
+  {
+    "index": 49,
+    "id": "83:1021",
+    "name": "Frame 48096688",
+    "format": "PNG",
+    "width": 822,
+    "height": 1180,
+    "aspectRatio": "0.697",
+    "size": 984002
+  },
+  {
+    "index": 50,
+    "id": "83:1022",
+    "name": "Frame 48096681",
+    "format": "PNG",
+    "width": 374,
+    "height": 76,
+    "aspectRatio": "4.921",
+    "size": 4569
+  },
+  {
+    "index": 51,
+    "id": "83:1025",
+    "name": "Frame 48096224",
+    "format": "PNG",
+    "width": 758,
+    "height": 618,
+    "aspectRatio": "1.227",
+    "size": 938861
+  },
+  {
+    "index": 52,
+    "id": "83:1026",
+    "name": "perfume-bottle-nature 2",
+    "format": "PNG",
+    "width": 758,
+    "height": 618,
+    "aspectRatio": "1.227",
+    "size": 938861
+  },
+  {
+    "index": 53,
+    "id": "83:1027",
+    "name": "Frame 48096223",
+    "format": "PNG",
+    "width": 758,
+    "height": 96,
+    "aspectRatio": "7.896",
+    "size": 7952
+  },
+  {
+    "index": 54,
+    "id": "83:1030",
+    "name": "Frame 2147241061",
+    "format": "PNG",
+    "width": 758,
+    "height": 102,
+    "aspectRatio": "7.431",
+    "size": 9415
+  },
+  {
+    "index": 55,
+    "id": "83:1031",
+    "name": "Button.base",
+    "format": "PNG",
+    "width": 382,
+    "height": 102,
+    "aspectRatio": "3.745",
+    "size": 5177
+  },
+  {
+    "index": 56,
+    "id": "83:1036",
+    "name": "Button.base",
+    "format": "PNG",
+    "width": 334,
+    "height": 102,
+    "aspectRatio": "3.275",
+    "size": 4176
+  },
+  {
+    "index": 57,
+    "id": "83:1002",
+    "name": "Frame 48096687",
+    "format": "PNG",
+    "width": 822,
+    "height": 1180,
+    "aspectRatio": "0.697",
+    "size": 892681
+  },
+  {
+    "index": 58,
+    "id": "83:1003",
+    "name": "Frame 48096681",
+    "format": "PNG",
+    "width": 374,
+    "height": 76,
+    "aspectRatio": "4.921",
+    "size": 4569
+  },
+  {
+    "index": 59,
+    "id": "83:1006",
+    "name": "Frame 48096224",
+    "format": "PNG",
+    "width": 758,
+    "height": 618,
+    "aspectRatio": "1.227",
+    "size": 857100
+  },
+  {
+    "index": 60,
+    "id": "83:1007",
+    "name": "Gemini_Generated_Image_hg7q8ghg7q8ghg7q 2",
+    "format": "PNG",
+    "width": 758,
+    "height": 618,
+    "aspectRatio": "1.227",
+    "size": 857100
+  },
+  {
+    "index": 61,
+    "id": "83:1008",
+    "name": "Frame 48096223",
+    "format": "PNG",
+    "width": 758,
+    "height": 96,
+    "aspectRatio": "7.896",
+    "size": 7785
+  },
+  {
+    "index": 62,
+    "id": "83:1011",
+    "name": "Frame 2147241061",
+    "format": "PNG",
+    "width": 758,
+    "height": 102,
+    "aspectRatio": "7.431",
+    "size": 9415
+  },
+  {
+    "index": 63,
+    "id": "83:1012",
+    "name": "Button.base",
+    "format": "PNG",
+    "width": 382,
+    "height": 102,
+    "aspectRatio": "3.745",
+    "size": 5177
+  },
+  {
+    "index": 64,
+    "id": "83:1017",
+    "name": "Button.base",
+    "format": "PNG",
+    "width": 334,
+    "height": 102,
+    "aspectRatio": "3.275",
+    "size": 4176
+  },
+  {
+    "index": 65,
+    "id": "83:1040",
+    "name": "Frame 48096689",
+    "format": "PNG",
+    "width": 822,
+    "height": 1180,
+    "aspectRatio": "0.697",
+    "size": 789105
+  },
+  {
+    "index": 66,
+    "id": "83:1041",
+    "name": "Frame 48096681",
+    "format": "PNG",
+    "width": 374,
+    "height": 76,
+    "aspectRatio": "4.921",
+    "size": 4569
+  },
+  {
+    "index": 67,
+    "id": "83:1044",
+    "name": "Frame 48096224",
+    "format": "PNG",
+    "width": 758,
+    "height": 618,
+    "aspectRatio": "1.227",
+    "size": 754519
+  },
+  {
+    "index": 68,
+    "id": "83:1045",
+    "name": "perfume-ad-rock-with-smoke-effect-generative-ai 2",
+    "format": "PNG",
+    "width": 758,
+    "height": 618,
+    "aspectRatio": "1.227",
+    "size": 754519
+  },
+  {
+    "index": 69,
+    "id": "83:1046",
+    "name": "Frame 48096223",
+    "format": "PNG",
+    "width": 758,
+    "height": 96,
+    "aspectRatio": "7.896",
+    "size": 7526
+  },
+  {
+    "index": 70,
+    "id": "83:1049",
+    "name": "Frame 2147241061",
+    "format": "PNG",
+    "width": 758,
+    "height": 102,
+    "aspectRatio": "7.431",
+    "size": 9415
+  },
+  {
+    "index": 71,
+    "id": "83:1050",
+    "name": "Button.base",
+    "format": "PNG",
+    "width": 382,
+    "height": 102,
+    "aspectRatio": "3.745",
+    "size": 5177
+  },
+  {
+    "index": 72,
+    "id": "83:1055",
+    "name": "Button.base",
+    "format": "PNG",
+    "width": 334,
+    "height": 102,
+    "aspectRatio": "3.275",
+    "size": 4176
+  },
+  {
+    "index": 73,
+    "id": "83:1059",
+    "name": "Frame 48096690",
+    "format": "PNG",
+    "width": 822,
+    "height": 1180,
+    "aspectRatio": "0.697",
+    "size": 789105
+  },
+  {
+    "index": 74,
+    "id": "83:1060",
+    "name": "Frame 48096681",
+    "format": "PNG",
+    "width": 374,
+    "height": 76,
+    "aspectRatio": "4.921",
+    "size": 4569
+  },
+  {
+    "index": 75,
+    "id": "83:1063",
+    "name": "Frame 48096224",
+    "format": "PNG",
+    "width": 758,
+    "height": 618,
+    "aspectRatio": "1.227",
+    "size": 754519
+  },
+  {
+    "index": 76,
+    "id": "83:1064",
+    "name": "perfume-ad-rock-with-smoke-effect-generative-ai 2",
+    "format": "PNG",
+    "width": 758,
+    "height": 618,
+    "aspectRatio": "1.227",
+    "size": 754519
+  },
+  {
+    "index": 77,
+    "id": "83:1065",
+    "name": "Frame 48096223",
+    "format": "PNG",
+    "width": 758,
+    "height": 96,
+    "aspectRatio": "7.896",
+    "size": 7526
+  },
+  {
+    "index": 78,
+    "id": "83:1068",
+    "name": "Frame 2147241061",
+    "format": "PNG",
+    "width": 758,
+    "height": 102,
+    "aspectRatio": "7.431",
+    "size": 9415
+  },
+  {
+    "index": 79,
+    "id": "83:1069",
+    "name": "Button.base",
+    "format": "PNG",
+    "width": 382,
+    "height": 102,
+    "aspectRatio": "3.745",
+    "size": 5177
+  }
+]

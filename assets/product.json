@@ -1,0 +1,222 @@
+[
+  {
+    "id": "product-001",
+    "name": "Elanor Ember",
+    "brand": "LAZZARO",
+    "price": 150,
+    "originalPrice": null,
+    "description": null,
+    "mainImage": "assets/bundle-images/28_Gemini_Generated_Image_hg.png",
+    "galleryImages": [
+      "assets/bundle-images/28_Gemini_Generated_Image_hg.png"
+    ],
+    "category": "For Him",
+    "volume": null,
+    "fragranceNotes": ["Patchouli", "Vanilla", "Tonka Bean"],
+    "specifications": null
+  },
+  {
+    "id": "product-002",
+    "name": "Elanor Ember",
+    "brand": "LAZZARO",
+    "price": 29,
+    "originalPrice": null,
+    "description": null,
+    "mainImage": "assets/bundle-images/36_perfume-ad-rock-with-smoke-effect-generative-ai 2.png",
+    "galleryImages": [
+      "assets/bundle-images/36_perfume-ad-rock-with-smoke-effect-generative-ai 2.png"
+    ],
+    "category": "For Him",
+    "volume": null,
+    "fragranceNotes": ["Patchouli", "Vanilla", "Tonka Bean"],
+    "specifications": null
+  },
+  {
+    "id": "product-003",
+    "name": "Elanor Ember",
+    "brand": "LAZZARO",
+    "price": 490,
+    "originalPrice": null,
+    "description": null,
+    "mainImage": "assets/enigmatic-elixir-juniper-berry-red-currant-bergamot-perfume-blend 1.png",
+    "galleryImages": [
+      "assets/enigmatic-elixir-juniper-berry-red-currant-bergamot-perfume-blend 1.png"
+    ],
+    "category": "For Him",
+    "volume": null,
+    "fragranceNotes": ["Patchouli", "Vanilla", "Tonka Bean"],
+    "specifications": null
+  },
+  {
+    "id": "product-004",
+    "name": "Elanor Ember",
+    "brand": "LAZZARO",
+    "price": 490,
+    "originalPrice": null,
+    "description": null,
+    "mainImage": "assets/perfume-bottle-nature 1.png",
+    "galleryImages": [
+      "assets/perfume-bottle-nature 1.png"
+    ],
+    "category": "For Him",
+    "volume": null,
+    "fragranceNotes": ["Patchouli", "Vanilla", "Tonka Bean"],
+    "specifications": null
+  },
+  {
+    "id": "product-005",
+    "name": "Elanor Ember",
+    "brand": "LAZZARO",
+    "price": 150,
+    "originalPrice": null,
+    "description": null,
+    "mainImage": "assets/bundle-images/60_Gemini_Generated_Image_hg7q8ghg7q8ghg7q 2.png",
+    "galleryImages": [
+      "assets/bundle-images/60_Gemini_Generated_Image_hg7q8ghg7q8ghg7q 2.png"
+    ],
+    "category": "For Him",
+    "volume": null,
+    "fragranceNotes": ["Patchouli", "Vanilla", "Tonka Bean"],
+    "specifications": null
+  },
+  {
+    "id": "product-006",
+    "name": "Elanor Ember",
+    "brand": "LAZZARO",
+    "price": 490,
+    "originalPrice": null,
+    "description": null,
+    "mainImage": "assets/bundle-images/44_perfume-bottle-nature 2.png",
+    "galleryImages": [
+      "assets/bundle-images/44_perfume-bottle-nature 2.png"
+    ],
+    "category": "For Him",
+    "volume": null,
+    "fragranceNotes": ["Patchouli", "Vanilla", "Tonka Bean"],
+    "specifications": null
+  },
+  {
+    "id": "product-007",
+    "name": "Elanor Ember",
+    "brand": "LAZZARO",
+    "price": 490,
+    "originalPrice": null,
+    "description": null,
+    "mainImage": "assets/bundle-images/52_perfume-bottle-nature 2.png",
+    "galleryImages": [
+      "assets/bundle-images/52_perfume-bottle-nature 2.png"
+    ],
+    "category": "For Him",
+    "volume": null,
+    "fragranceNotes": ["Patchouli", "Vanilla", "Tonka Bean"],
+    "specifications": null
+  },
+  {
+    "id": "product-008",
+    "name": "Elanor Ember",
+    "brand": "LAZZARO",
+    "price": 29,
+    "originalPrice": null,
+    "description": null,
+    "mainImage": "assets/bundle-images/68_perfume-ad-rock-with-smoke-effect-generative-ai 2.png",
+    "galleryImages": [
+      "assets/bundle-images/68_perfume-ad-rock-with-smoke-effect-generative-ai 2.png"
+    ],
+    "category": "For Him",
+    "volume": null,
+    "fragranceNotes": ["Patchouli", "Vanilla", "Tonka Bean"],
+    "specifications": null
+  },
+  {
+    "id": "product-009",
+    "name": "Elanor Ember",
+    "brand": "LAZZARO",
+    "price": 29,
+    "originalPrice": null,
+    "description": null,
+    "mainImage": "assets/bundle-images/76_perfume-ad-rock-with-smoke-effect-generative-ai 2.png",
+    "galleryImages": [
+      "assets/bundle-images/76_perfume-ad-rock-with-smoke-effect-generative-ai 2.png"
+    ],
+    "category": "For Him",
+    "volume": null,
+    "fragranceNotes": ["Patchouli", "Vanilla", "Tonka Bean"],
+    "specifications": null
+  },
+  {
+    "id": "product-010",
+    "name": "Elanor Ember",
+    "brand": "LAZZARO",
+    "price": 150,
+    "originalPrice": null,
+    "description": null,
+    "mainImage": "assets/enigmatic-elixir-juniper-berry-red-currant-bergamot-perfume-blend 1.png",
+    "galleryImages": [
+      "assets/enigmatic-elixir-juniper-berry-red-currant-bergamot-perfume-blend 1.png"
+    ],
+    "category": "For Him",
+    "volume": null,
+    "fragranceNotes": ["Patchouli", "Vanilla", "Tonka Bean"],
+    "specifications": null
+  },
+  {
+    "id": "product-011",
+    "name": "Female Perfume",
+    "brand": "LAZZARO",
+    "price": 59,
+    "originalPrice": null,
+    "description": "Everyday elegance And Perfect For Your Body",
+    "mainImage": "assets/Rectangle 14.png",
+    "galleryImages": [
+      "assets/Rectangle 14.png"
+    ],
+    "category": "Female",
+    "volume": null,
+    "fragranceNotes": [],
+    "specifications": {
+      "Type": "EDT",
+      "Scent": "FRESH",
+      "Longevity": "6HRS"
+    }
+  },
+  {
+    "id": "product-012",
+    "name": "Male Perfume",
+    "brand": "LAZZARO",
+    "price": 59,
+    "originalPrice": null,
+    "description": "Everyday elegance And Perfect For Your Body",
+    "mainImage": "assets/enigmatic-elixir-juniper-berry-red-currant-bergamot-perfume-blend 1.png",
+    "galleryImages": [
+      "assets/enigmatic-elixir-juniper-berry-red-currant-bergamot-perfume-blend 1.png"
+    ],
+    "category": "Male",
+    "volume": null,
+    "fragranceNotes": [],
+    "specifications": {
+      "Type": "EDT",
+      "Scent": "FRESH",
+      "Longevity": "6HRS"
+    }
+  },
+  {
+    "id": "product-013",
+    "name": "Unisex Perfume",
+    "brand": "LAZZARO",
+    "price": 59,
+    "originalPrice": null,
+    "description": "Everyday elegance And Perfect For Your Body",
+    "mainImage": "assets/perfume-bottle-nature 1.png",
+    "galleryImages": [
+      "assets/perfume-bottle-nature 1.png"
+    ],
+    "category": "Unisex",
+    "volume": null,
+    "fragranceNotes": [],
+    "specifications": {
+      "Type": "EDT",
+      "Scent": "FRESH",
+      "Longevity": "6HRS"
+    }
+  }
+]
